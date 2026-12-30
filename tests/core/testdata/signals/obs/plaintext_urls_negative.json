@@ -1,0 +1,7 @@
+[
+  {"kind":"constant","lang":"python","line":2,"symbol":"DB","value":"postgres://u@localhost/app?sslmode=disable"},
+  {"kind":"constant","lang":"python","line":3,"symbol":"DB_DOC","value":"postgres://u@db.example.com/app?sslmode=disable"},
+  {"kind":"constant","lang":"python","line":4,"symbol":"REDIS","value":"rediss://cache.corp.net:6379"},
+  {"kind":"constant","lang":"python","line":5,"symbol":"REDIS_LOCAL","value":"redis://localhost:6379"},
+  {"kind":"constant","lang":"python","line":6,"symbol":"REDIS_DOC","value":"redis://cache.example.com:6379"}
+]

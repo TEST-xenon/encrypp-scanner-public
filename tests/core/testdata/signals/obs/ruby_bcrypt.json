@@ -1,0 +1,3 @@
+[
+  {"kind":"call","lang":"ruby","line":2,"symbol":"BCrypt::Password.create","args":[{"kind":"literal","lit_type":"number","name":"cost","value":"4"}]}
+]

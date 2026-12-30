@@ -1,0 +1,13 @@
+package sample
+
+func issue(x lookalike) {
+    x.CreateCertificate()
+    x.X509KeyPair(nil, nil)
+    x.LoadX509KeyPair("a", "b")
+    x.ParseCertificate(nil)
+    x.Verify(nil)
+}
+
+func parse(x lookalike) {
+	x.DecryptPEMBlock(nil, nil)
+}

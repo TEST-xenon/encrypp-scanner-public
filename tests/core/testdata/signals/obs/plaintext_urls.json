@@ -1,0 +1,6 @@
+[
+  {"kind":"call","lang":"python","line":2,"symbol":"connect","args":[{"kind":"literal","lit_type":"string","value":"postgres://u@db.corp.net/app?sslmode=disable"}]},
+  {"kind":"constant","lang":"python","line":3,"symbol":"DB","value":"postgres://u@db.corp.net/app?sslmode=disable"},
+  {"kind":"call","lang":"python","line":4,"symbol":"connect","args":[{"kind":"literal","lit_type":"string","value":"redis://cache.corp.net:6379"}]},
+  {"kind":"constant","lang":"python","line":5,"symbol":"REDIS","value":"redis://cache.corp.net:6379"}
+]

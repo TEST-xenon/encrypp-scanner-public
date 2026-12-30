@@ -1,0 +1,1 @@
+lookalike.load_pem_x509_certificate(data)

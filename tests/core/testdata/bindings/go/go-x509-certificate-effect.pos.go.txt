@@ -1,0 +1,21 @@
+package sample
+
+import (
+    "crypto/x509"
+    "crypto/tls"
+)
+
+func issue(template *x509.Certificate, signer any) {
+    x509.CreateCertificate(nil, template, template, nil, signer)
+    tls.X509KeyPair(nil, nil)
+    tls.LoadX509KeyPair("server.crt", "server.key")
+    x509.ParseCertificate(nil)
+}
+
+func verify(c *x509.Certificate, options x509.VerifyOptions) {
+    c.Verify(options)
+}
+
+func parse(blk *pem.Block) {
+	x509.DecryptPEMBlock(blk, nil)
+}

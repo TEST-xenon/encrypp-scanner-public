@@ -1,0 +1,2 @@
+lookalike.client("kms")
+lookalike.kms.create_key(KeySpec="RSA_2048")

@@ -1,0 +1,4 @@
+import boto3
+
+boto3.client("kms")
+boto3.kms.create_key(KeySpec="RSA_2048")

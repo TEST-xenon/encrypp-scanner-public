@@ -1,0 +1,23 @@
+{
+  "schema": "encryp-inv/findings/v1",
+  "findings": [],
+  "leads": [
+    {
+      "file": "main.rs",
+      "line": 4,
+      "kind": "unmodeled-call",
+      "detail": "unmodeled call ring::digest::digest in namespace ring (1 call(s))",
+      "symbol": "ring::digest::digest",
+      "count": 1
+    }
+  ],
+  "coverage_files": [
+    {
+      "file": "main.rs",
+      "language": "rust",
+      "kind": "source",
+      "status": "read",
+      "observations": 4
+    }
+  ]
+}
